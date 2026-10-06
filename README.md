@@ -26,14 +26,6 @@
     <img src="https://github-readme-streak-stats.herokuapp.com/?user=ksalokya&theme=radical" width="60%">
 </div>
 <hr>
-
-<div align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=ksalokya&theme=react-dark&hide_border=true&area=true">
-</div>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ksalokya&theme=discord&column=8">
-</div>
   
 <!-- ## 🔧 Technologies & Tools I can work with :
 
