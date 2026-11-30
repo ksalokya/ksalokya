@@ -1,64 +1,55 @@
-# <img src="https://readme-typing-svg.herokuapp.com/?font=Segoe&color=%233BF7F5&size=110&center=true&vCenter=true&width=1700&height=400&lines=Hello!+I%27m+Salokya+Kumar.">
-<div align="center">
-    <img src="https://capsule-render.vercel.app/api?type=slice&color=gradient&height=90" width="180">
-    <img src="https://capsule-render.vercel.app/api?type=slice&color=gradient&height=90&reversal=true" width="180">
-</div>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chase-dark.svg"/><img src="assets/chase-light.svg" alt="Hi, I'm Salokya Kumar - a cat chasing a mouse" width="100%"/></picture></p>
 
-- 🔭 I’ve designed and developed various Full Stack projects.
-- 👀 I’m interested in Full Stack Development & Cyber Security.
-- 💞️ I’m looking to collaborate on any project that'll help me to learn new things!
-- 💬 Ask me about anything, I will be happy to help!
-- ⚡ Fun fact: Comments to temporarily remove part of code..😁
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=ksalokya&color=a0522d&style=flat-square&label=visitors" alt="visitors"/>
+<a href="https://ksalokya.github.io"><img src="https://img.shields.io/badge/portfolio-ksalokya.github.io-a0522d?style=flat-square" alt="portfolio"/></a>
+</p>
 
-<div>
- <img src="https://komarev.com/ghpvc/?username=ksalokya&style=plastic">
- <img src="https://badges.frapsoft.com/os/v2/open-source.svg?v=103)](https://github.com/ksalokya">
-</div>
+## 🐱 About me
 
-## &#x1f4c8; GitHub Stats
+- 🏠 Full-stack developer, building things from Spring Boot microservices to React UIs.
+- 🐭 Bugs are like that mouse: always one hole ahead. I keep chasing anyway.
+- 🧀 Currently exploring LLMs, distributed systems, cybersecurity and whatever else catches my eye.
 
-<div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=ksalokya&theme=tokyonight&show_icons=true&hide_border=true&count_private=true" width="45%" height="175px">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=ksalokya&hide=jupyter%20notebook&langs_count=10&layout=compact&hide_border=true&theme=tokyonight" width="45%" height="175px">
-</div>
+## 📈 Chase stats
 
-<div align="center">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=ksalokya&theme=radical" width="60%">
-</div>
-<hr>
-  
-<!-- ## 🔧 Technologies & Tools I can work with :
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ksalokya&show_icons=true&count_private=true&bg_color=1b1622&title_color=f2b48a&text_color=e6d5c3&icon_color=8494ad&border_color=4a3b5c"/><img src="https://github-readme-stats.vercel.app/api?username=ksalokya&show_icons=true&count_private=true&bg_color=fff6ec&title_color=a0522d&text_color=5a3420&icon_color=6f7f99&border_color=e9b48f" alt="GitHub stats" height="170"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ksalokya&layout=compact&hide=jupyter%20notebook&langs_count=8&bg_color=1b1622&title_color=f2b48a&text_color=e6d5c3&icon_color=8494ad&border_color=4a3b5c"/><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ksalokya&layout=compact&hide=jupyter%20notebook&langs_count=8&bg_color=fff6ec&title_color=a0522d&text_color=5a3420&icon_color=6f7f99&border_color=e9b48f" alt="top languages" height="170"/></picture>
+</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=ksalokya&background=1b1622&border=4a3b5c&ring=8494ad&fire=f2b48a&currStreakLabel=f2b48a&sideLabels=e6d5c3&currStreakNum=ffe9cf&sideNums=ffe9cf&dates=b9a3c9"/><img src="https://github-readme-streak-stats.herokuapp.com/?user=ksalokya&background=fff6ec&border=e9b48f&ring=6f7f99&fire=c0392b&currStreakLabel=a0522d&sideLabels=5a3420&currStreakNum=4a2a17&sideNums=4a2a17&dates=a0622a" alt="GitHub streak" width="60%"/></picture></p>
+
+## 🧀 Cheese I've stashed <sub>(featured projects)</sub>
 
 <div align="center">
-    <code><img height="45" alt="C" src="https://github.com/devicons/devicon/blob/master/icons/c/c-original.svg"></code>
-    <code><img height="45" alt="C++" src="https://github.com/devicons/devicon/blob/master/icons/cplusplus/cplusplus-original.svg"></code>
-    <code><img height="45" alt="Java" src="https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg"></code>
-    <code><img height="45" alt="Python" src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg"></code>
-    <code><img height="45" alt="SQL" style="background: white;" src="https://img.icons8.com/external-soft-fill-juicy-fish/60/000000/external-sql-coding-and-development-soft-fill-soft-fill-juicy-fish.png"></code>
-    <code><img height="45" alt="JavaScript" style="background: white;" src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg"></code>
-  <code><img height="45" alt="HTML5" style="background: white;" src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg"></code>
-  <code><img height="45" alt="CSS3" style="background: white;" src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-original.svg"></code>
-  <code><img height="45" alt="Bootstrap" style="background: white;" src="https://github.com/devicons/devicon/blob/master/icons/bootstrap/bootstrap-plain-wordmark.svg"></code>
-  <code><img height="45" alt="React" style="background: white;" src="https://github.com/devicons/devicon/blob/master/icons/react/react-original.svg"></code>
-  <code><img height="45" alt="Node.js" style="background: white;" src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg"></code>
-  <code><img height="45" alt="MongoDB" style="background: white;" src="https://github.com/devicons/devicon/blob/master/icons/mongodb/mongodb-plain-wordmark.svg"></code>
-  <code><img height="45" alt="Mysql" style="background: white;" src="https://pics.freeicons.io/uploads/icons/png/19218518301553750371-512.png"></code>
-  <code><img height="45" alt="Firebase" style="background: white;" src="https://github.com/devicons/devicon/blob/master/icons/firebase/firebase-plain.svg"></code>
-  <code><img height="45" alt="Material UI" style="background: white;" src="https://github.com/devicons/devicon/blob/master/icons/materialui/materialui-original.svg"></code>
-  <code><img height="45" alt="React Bootstrap" style="background: white;" src="https://avatars.githubusercontent.com/u/6853419?s=200&v=4"></code>
-  <code><img height="45" alt="Seo" style="background: white;" src="https://github.com/ksalokya/ksalokya/blob/main/assests/images/seo.svg"></code>
-  <code><img height="45" alt="Pandas" style="background: white;" src="https://github.com/devicons/devicon/blob/master/icons/pandas/pandas-original-wordmark.svg"></code>
-  <code><img height="45" alt="NumPy" style="background: white;" src="https://github.com/devicons/devicon/blob/master/icons/numpy/numpy-original-wordmark.svg"></code>
-  <code><img height="45" alt="Seaborn" style="background: white;" src="https://github.com/mwaskom/seaborn/blob/master/doc/_static/logo-mark-lightbg.svg"></code>
-  <code><img height="45" alt="Matplotlib" style="background: white;" src="https://github.com/matplotlib/matplotlib/blob/main/doc/_static/matplotlib-icon.svg"></code>
-  <code><img height="45" alt="Linux" style="background: white;" src="https://www.vectorlogo.zone/logos/linux/linux-icon.svg"></code>
-  <code><img height="45" alt="Git" style="background: white;" src="https://github.com/ksalokya/devicon/blob/master/icons/git/git-original.svg"></code>
-  <code><img height="45" alt="Postman" style="background: white;" src="https://github.com/ksalokya/ksalokya/blob/main/assests/images/postman.svg"></code>
-  <code><img height="45" alt="Heroku" style="background: white;" src="https://github.com/ksalokya/devicon/blob/master/icons/heroku/heroku-original-wordmark.svg"></code>
-  <code><img height="45" alt="Netlify" style="background: white;" src="https://github.com/ksalokya/ksalokya/blob/main/assests/images/netlify.svg"></code>
-  <code><img height="45" alt="Webstorm" style="background: white;" src="https://pics.freeicons.io/uploads/icons/png/11255943571552037069-512.png"></code>
-  <code><img height="45" alt="Clion" style="background: white;" src="https://pics.freeicons.io/uploads/icons/png/7547080541536207303-512.png"></code>
-  <code><img height="45" alt="Atom" style="background: white;" src="https://pics.freeicons.io/uploads/icons/png/4720900691536126574-512.png"></code>
-  <code><img height="45" alt="Vscode" style="background: white;" src="https://pics.freeicons.io/uploads/icons/png/14178750871552037061-512.png"></code>
-  <code><img height="45" alt="Eclipse" style="background: white;" src="https://pics.freeicons.io/uploads/icons/png/10841419581536298171-512.png"></code>
-</div> -->
+<a href="https://github.com/ksalokya/devstorm"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ksalokya&repo=devstorm&bg_color=1b1622&title_color=f2b48a&text_color=e6d5c3&icon_color=8494ad&border_color=4a3b5c"/><img src="https://github-readme-stats.vercel.app/api/pin/?username=ksalokya&repo=devstorm&bg_color=fff6ec&title_color=a0522d&text_color=5a3420&icon_color=6f7f99&border_color=e9b48f" alt="devstorm" width="49%" align="top"/></picture></a>
+<a href="https://github.com/ksalokya/backSlash"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ksalokya&repo=backSlash&bg_color=1b1622&title_color=f2b48a&text_color=e6d5c3&icon_color=8494ad&border_color=4a3b5c"/><img src="https://github-readme-stats.vercel.app/api/pin/?username=ksalokya&repo=backSlash&bg_color=fff6ec&title_color=a0522d&text_color=5a3420&icon_color=6f7f99&border_color=e9b48f" alt="backSlash" width="49%" align="top"/></picture></a>
+<a href="https://github.com/ksalokya/debloater"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ksalokya&repo=debloater&bg_color=1b1622&title_color=f2b48a&text_color=e6d5c3&icon_color=8494ad&border_color=4a3b5c"/><img src="https://github-readme-stats.vercel.app/api/pin/?username=ksalokya&repo=debloater&bg_color=fff6ec&title_color=a0522d&text_color=5a3420&icon_color=6f7f99&border_color=e9b48f" alt="debloater" width="49%" align="top"/></picture></a>
+<a href="https://github.com/ksalokya/bizops-dashboard"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ksalokya&repo=bizops-dashboard&bg_color=1b1622&title_color=f2b48a&text_color=e6d5c3&icon_color=8494ad&border_color=4a3b5c"/><img src="https://github-readme-stats.vercel.app/api/pin/?username=ksalokya&repo=bizops-dashboard&bg_color=fff6ec&title_color=a0522d&text_color=5a3420&icon_color=6f7f99&border_color=e9b48f" alt="bizops-dashboard" width="49%" align="top"/></picture></a>
+<a href="https://github.com/ksalokya/adBlocker"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ksalokya&repo=adBlocker&bg_color=1b1622&title_color=f2b48a&text_color=e6d5c3&icon_color=8494ad&border_color=4a3b5c"/><img src="https://github-readme-stats.vercel.app/api/pin/?username=ksalokya&repo=adBlocker&bg_color=fff6ec&title_color=a0522d&text_color=5a3420&icon_color=6f7f99&border_color=e9b48f" alt="adBlocker" width="49%" align="top"/></picture></a>
+<a href="https://github.com/ksalokya/simple-chatbot"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ksalokya&repo=simple-chatbot&bg_color=1b1622&title_color=f2b48a&text_color=e6d5c3&icon_color=8494ad&border_color=4a3b5c"/><img src="https://github-readme-stats.vercel.app/api/pin/?username=ksalokya&repo=simple-chatbot&bg_color=fff6ec&title_color=a0522d&text_color=5a3420&icon_color=6f7f99&border_color=e9b48f" alt="simple-chatbot" width="49%" align="top"/></picture></a>
+</div>
+
+<p align="center">
+<a href="https://npmjs.com/package/devstorm"><img src="https://img.shields.io/badge/devstorm-npm-c0392b?style=flat-square&logo=npm" alt="devstorm on npm"/></a>
+<a href="https://backslash.netlify.app"><img src="https://img.shields.io/badge/backSlash-live-a0522d?style=flat-square&logo=netlify&logoColor=white" alt="backSlash live"/></a>
+<a href="https://enterprise-planning.netlify.app"><img src="https://img.shields.io/badge/bizops--dashboard-live-6f7f99?style=flat-square&logo=netlify&logoColor=white" alt="bizops-dashboard live"/></a>
+</p>
+
+## 🐾 Training grounds
+
+<table align="center"><tr>
+<td align="center"><a href="https://github.com/ksalokya/spring-boot-learning"><b>☕ spring-boot-learning</b></a><br/><sub>Java · Spring · Kafka</sub></td>
+<td align="center"><a href="https://github.com/ksalokya/nodejs-learning"><b>🟢 nodejs-learning</b></a><br/><sub>Node · Express</sub></td>
+<td align="center"><a href="https://github.com/ksalokya/javascript-learning"><b>🟨 javascript-learning</b></a><br/><sub>JS · TS · React</sub></td>
+</tr><tr>
+<td align="center"><a href="https://github.com/ksalokya/python-data-science"><b>🐍 python-data-science</b></a><br/><sub>NumPy · pandas · ML</sub></td>
+<td align="center"><a href="https://github.com/ksalokya/kotlin-ktor"><b>🟣 kotlin-ktor</b></a><br/><sub>Kotlin · Ktor</sub></td>
+<td align="center"><a href="https://github.com/ksalokya/web-mini-projects"><b>🌐 web-mini-projects</b></a><br/><sub>HTML · CSS · React</sub></td>
+</tr></table>
+
+## 🛠️ Tools in the toolbox
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,kafka,kotlin,js,ts,react,nodejs,express,python,mysql,mongodb,docker,kubernetes,git,linux&perline=8&theme=dark"/><img src="https://skillicons.dev/icons?i=java,spring,kafka,kotlin,js,ts,react,nodejs,express,python,mysql,mongodb,docker,kubernetes,git,linux&perline=8&theme=light" alt="tech stack"/></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/the-end-dark.svg"/><img src="assets/the-end-light.svg" alt="The End" width="100%"/></picture></p>
